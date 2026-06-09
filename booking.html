@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Project — LUMO Creative Solutions</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%231640E8'/><text x='50%' y='50%' dominant-baseline='central' text-anchor='middle' font-size='14' font-weight='900' fill='white' font-family='Inter,sans-serif'>L</text></svg>">
+</head>
+<body>
+
+<!-- ===================== NAVIGATION ===================== -->
+<nav class="nav" id="mainNav">
+  <div class="nav__inner">
+    <a href="index.html" class="logo">LUM<span class="logo__o"></span></a>
+    <div class="nav__links">
+      <a href="index.html" class="nav__link">Home</a>
+      <a href="portfolio.html" class="nav__link">Portfolio</a>
+      <a href="brands.html" class="nav__link">Brands We Work With</a>
+      <a href="contact.html" class="nav__link">Contact Us</a>
+      <a href="booking.html" class="nav__link nav__book active">Book Now</a>
+    </div>
+    <button class="nav__burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav__mobile-menu" id="mobileMenu">
+  <a href="index.html" class="nav__link">Home</a>
+  <a href="portfolio.html" class="nav__link">Portfolio</a>
+  <a href="brands.html" class="nav__link">Brands We Work With</a>
+  <a href="contact.html" class="nav__link">Contact Us</a>
+  <a href="booking.html" class="nav__link nav__book active">Book Now</a>
+</div>
+
+<!-- ===================== BOOKING MAIN ===================== -->
+<div class="booking-page">
+
+  <!-- Hero -->
+  <div class="booking-hero">
+    <div class="container" style="text-align:center">
+      <span class="label">Online Booking</span>
+      <h1 class="sec-title" style="margin-bottom:12px">Book a Project</h1>
+      <p class="sec-desc" style="margin:0 auto;max-width:440px">Fill out the form below and we'll confirm your booking within 24 hours. For urgent enquiries, call <strong style="color:white">+1 (876) 960-5800</strong>.</p>
+    </div>
+  </div>
+
+  <!-- Steps Indicator -->
+  <div class="container">
+    <div class="booking-steps-bar" id="stepsBar">
+      <div class="bstep active" id="bstep1">
+        <div class="bstep__circle">1</div>
+        <span class="bstep__lbl">Your Info</span>
+      </div>
+      <div class="bstep" id="bstep2">
+        <div class="bstep__circle">2</div>
+        <span class="bstep__lbl">Project Details</span>
+      </div>
+      <div class="bstep" id="bstep3">
+        <div class="bstep__circle">3</div>
+        <span class="bstep__lbl">Schedule</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Form -->
+  <div class="booking-wrap">
+
+    <!-- ============ STEP 1: CLIENT INFO ============ -->
+    <div class="bstep-form active" id="step1">
+      <div class="form-card">
+
+        <h2 class="form-title">About You</h2>
+        <p style="font-size:14px;color:var(--text-muted);margin-bottom:24px;margin-top:-14px">Step 1 of 3 &mdash; Tell us who you are.</p>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-lbl" for="b-fname">First Name <span style="color:#FFD200">*</span></label>
+            <input class="form-input" type="text" id="b-fname" placeholder="John" required>
+          </div>
+          <div class="form-group">
+            <label class="form-lbl" for="b-lname">Last Name <span style="color:#FFD200">*</span></label>
+            <input class="form-input" type="text" id="b-lname" placeholder="Mensah" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-lbl" for="b-email">Email Address <span style="color:#FFD200">*</span></label>
+          <input class="form-input" type="email" id="b-email" placeholder="john@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-lbl" for="b-phone">Phone Number <span style="color:#FFD200">*</span></label>
+          <div class="form-phone-wrap">
+            <select class="form-input form-phone-prefix" id="b-phone-code" aria-label="Country code">
+              <option value="+1-876">🇯🇲 +1 (876)</option>
+              <option value="+1">🇺🇸 +1</option>
+              <option value="+44">🇬🇧 +44</option>
+              <option value="+234">🇳🇬 +234</option>
+              <option value="+27">🇿🇦 +27</option>
+              <option value="+254">🇰🇪 +254</option>
+              <option value="+256">🇺🇬 +256</option>
+              <option value="+255">🇹🇿 +255</option>
+              <option value="+251">🇪🇹 +251</option>
+              <option value="+212">🇲🇦 +212</option>
+              <option value="+225">🇨🇮 +225</option>
+              <option value="+221">🇸🇳 +221</option>
+              <option value="+237">🇨🇲 +237</option>
+              <option value="+49">🇩🇪 +49</option>
+              <option value="+33">🇫🇷 +33</option>
+              <option value="+971">🇦🇪 +971</option>
+              <option value="+91">🇮🇳 +91</option>
+              <option value="+86">🇨🇳 +86</option>
+              <option value="+61">🇦🇺 +61</option>
+              <option value="+1-876">🇯🇲 +1-876</option>
+            </select>
+            <input class="form-input" type="tel" id="b-phone" placeholder="876 960 5800" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-lbl" for="b-company">Company / Brand Name <span style="color:var(--text-muted-2)">(Optional)</span></label>
+          <input class="form-input" type="text" id="b-company" placeholder="Your company or brand name">
+        </div>
+
+        <div class="bstep-nav">
+          <span></span>
+          <button class="btn-next" onclick="nextStep(1)">
+            Next: Project Details
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ============ STEP 2: PROJECT DETAILS ============ -->
+    <div class="bstep-form" id="step2">
+      <div class="form-card">
+
+        <h2 class="form-title">Your Project</h2>
+        <p style="font-size:14px;color:var(--text-muted);margin-bottom:24px;margin-top:-14px">Step 2 of 3 &mdash; Tell us about the work you need.</p>
+
+        <div class="form-group">
+          <label class="form-lbl" for="b-type">Project Type <span style="color:#FFD200">*</span></label>
+          <select class="form-input" id="b-type" required>
+            <option value="" disabled selected>Select a project type...</option>
+            <option value="graphic-design">Graphic Design</option>
+            <option value="motion-graphics">Motion Graphics</option>
+            <option value="videography">Videography</option>
+            <option value="video-editing">Video Editing</option>
+            <option value="branding">Branding & Identity</option>
+            <option value="social-media">Social Media Content</option>
+            <option value="multiple">Multiple Services</option>
+            <option value="other">Other / Not Sure</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-lbl">Specific Services Needed <span style="color:var(--text-muted-2)">(Select all that apply)</span></label>
+          <div class="chk-grid" id="servicesChk">
+            <label class="chk-item">
+              <input type="checkbox" value="graphic-design">
+              <span>Graphic Design</span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" value="motion-graphics">
+              <span>Motion Graphics</span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" value="videography">
+              <span>Videography</span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" value="video-editing">
+              <span>Video Editing</span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" value="branding">
+              <span>Branding & Identity</span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" value="social-media">
+              <span>Social Media Content</span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" value="photography">
+              <span>Photography</span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" value="other">
+              <span>Other</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-lbl" for="b-desc">Project Description <span style="color:#FFD200">*</span></label>
+          <textarea class="form-input" id="b-desc" placeholder="Describe your project — what you need, your goals, any specific ideas or references you have in mind..." required style="min-height:110px"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-lbl" for="b-budget">Budget Range <span style="color:var(--text-muted-2)">(Optional)</span></label>
+          <select class="form-input" id="b-budget">
+            <option value="" disabled selected>Select a budget range...</option>
+            <option value="under-500">Under $500</option>
+            <option value="500-1500">$500 – $1,500</option>
+            <option value="1500-5000">$1,500 – $5,000</option>
+            <option value="5000-10000">$5,000 – $10,000</option>
+            <option value="10000+">$10,000+</option>
+            <option value="discuss">Let's Discuss</option>
+          </select>
+        </div>
+
+        <div class="bstep-nav">
+          <button class="btn-back" onclick="prevStep(2)">← Back</button>
+          <button class="btn-next" onclick="nextStep(2)">
+            Next: Schedule
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ============ STEP 3: SCHEDULE ============ -->
+    <div class="bstep-form" id="step3">
+      <div class="form-card">
+
+        <h2 class="form-title">Schedule Your Project</h2>
+        <p style="font-size:14px;color:var(--text-muted);margin-bottom:24px;margin-top:-14px">Step 3 of 3 &mdash; When do you want to get started?</p>
+
+        <div class="form-group">
+          <label class="form-lbl" for="b-date">Preferred Start Date <span style="color:#FFD200">*</span></label>
+          <input class="form-input" type="date" id="b-date" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-lbl">Project Timeline</label>
+          <div class="radio-group" id="timelineRadio">
+            <label class="radio-item" onclick="selectRadio(this)">
+              <input type="radio" name="timeline" value="standard">
+              <div class="radio-item__content">
+                <div class="radio-item__lbl">Standard (3–5 weeks)</div>
+                <div class="radio-item__desc">Allows thorough revisions and polished delivery</div>
+              </div>
+            </label>
+            <label class="radio-item" onclick="selectRadio(this)">
+              <input type="radio" name="timeline" value="rush">
+              <div class="radio-item__content">
+                <div class="radio-item__lbl">Rush (1–2 weeks)</div>
+                <div class="radio-item__desc">Priority scheduling — may carry a rush fee</div>
+              </div>
+            </label>
+            <label class="radio-item" onclick="selectRadio(this)">
+              <input type="radio" name="timeline" value="urgent">
+              <div class="radio-item__content">
+                <div class="radio-item__lbl">Urgent (Under 1 week)</div>
+                <div class="radio-item__desc">For time-critical projects — call us to confirm availability</div>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-lbl" for="b-notes">Additional Notes <span style="color:var(--text-muted-2)">(Optional)</span></label>
+          <textarea class="form-input" id="b-notes" placeholder="Any other details you'd like us to know — references, delivery format, special requirements..." style="min-height:90px"></textarea>
+        </div>
+
+        <!-- Confirmation note -->
+        <div style="padding:16px;background:rgba(255,210,0,0.07);border:1px solid rgba(255,210,0,0.18);border-radius:var(--radius-sm);margin-bottom:20px">
+          <p style="font-size:13.5px;color:rgba(255,255,255,0.78);line-height:1.65">
+            <strong style="color:var(--yellow)">Next steps:</strong> We'll review your request and contact you within <strong style="color:white">24 hours</strong> via phone or email to confirm your booking and discuss project details. Weekend slots fill quickly — book 3–5 days ahead.
+          </p>
+        </div>
+
+        <div class="bstep-nav">
+          <button class="btn-back" onclick="prevStep(3)">← Back</button>
+          <button class="btn-next" onclick="submitBooking()">
+            Confirm Booking
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20,6 9,17 4,12"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ============ SUCCESS ============ -->
+    <div class="booking-success" id="bookingSuccess">
+      <div class="booking-success__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22,4 12,14.01 9,11.01"/></svg>
+      </div>
+      <h2>Booking Request Sent!</h2>
+      <p>Thank you! We've received your project request and will contact you within <strong style="color:var(--yellow)">24 hours</strong> to confirm your booking and discuss the details.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <a href="portfolio.html" class="btn btn--white">View Our Work</a>
+        <a href="index.html" class="btn btn--outline">Back to Home</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="logo">LUM<span class="logo__o"></span></a>
+        <p class="footer__tagline">We create visual experiences that help brands stand out and connect with their audience.</p>
+        <div class="footer__social">
+          <a href="#" class="foot-soc" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="foot-soc" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+          <a href="#" class="foot-soc" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__col-title">Navigation</p>
+        <div class="footer__links">
+          <a href="index.html" class="footer__link">Home</a>
+          <a href="portfolio.html" class="footer__link">Portfolio</a>
+          <a href="brands.html" class="footer__link">Brands We Work With</a>
+          <a href="contact.html" class="footer__link">Contact Us</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__col-title">Services</p>
+        <div class="footer__links">
+          <a href="booking.html" class="footer__link">Graphic Design</a>
+          <a href="booking.html" class="footer__link">Motion Graphics</a>
+          <a href="booking.html" class="footer__link">Videography</a>
+          <a href="booking.html" class="footer__link">Branding & Identity</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__col-title">Contact</p>
+        <div class="footer__links">
+          <a href="mailto:hello@lumo.studio" class="footer__link">hello@lumo.studio</a>
+          <a href="tel:+18769605800" class="footer__link">+1 (876) 960-5800</a>
+          <span class="footer__link" style="cursor:default">Kingston, Jamaica</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">&copy; 2025 <a href="index.html">LUMO Creative Solutions</a>. All rights reserved.</p>
+      <p class="footer__copy">hello@lumo.studio &nbsp;·&nbsp; +1 (876) 960-5800</p>
+    </div>
+  </div>
+</footer>
+
+<script src="Js/app.js"></script>
+</body>
+</html>
